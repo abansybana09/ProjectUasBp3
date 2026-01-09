@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M60,10 C87.614,10 110,32.386 110,60 C110,87.614 87.614,110 60,110 C32.386,110 10,87.614 10,60 C10,32.386 32.386,10 60,10z"/>
+    <!-- Bowl -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,55 Q30,80 60,80 Q90,80 90,55 L85,55 Q85,75 60,75 Q35,75 35,55 Z"/>
+    <!-- Steam lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M45,45 Q48,35 45,25"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M60,45 Q63,35 60,25"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M75,45 Q78,35 75,25"/>
+    <!-- Chopsticks -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M55,60 L40,90"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M65,60 L80,90"/>
+</vector>
+

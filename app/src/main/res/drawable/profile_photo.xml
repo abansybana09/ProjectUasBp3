@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M60,5 A55,55 0 1,1 59.9,5"/>
+    <!-- Face circle -->
+    <path
+        android:fillColor="#FFCC80"
+        android:pathData="M60,25 A35,35 0 1,1 59.9,25"/>
+    <!-- Hair -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M25,55 Q25,15 60,15 Q95,15 95,55 Q95,35 60,30 Q25,35 25,55"/>
+    <!-- Eyes -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M45,50 A4,5 0 1,1 44.9,50"/>
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M75,50 A4,5 0 1,1 74.9,50"/>
+    <!-- Smile -->
+    <path
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M45,65 Q60,78 75,65"/>
+    <!-- Body/Shirt -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M30,95 Q30,75 60,75 Q90,75 90,95 L90,120 L30,120 Z"/>
+</vector>
+
